@@ -1,2 +1,2 @@
-Welcome to the ### User Behavior Analytics wiki!
+Welcome to the **User Behavior Analytics** wiki!
 
